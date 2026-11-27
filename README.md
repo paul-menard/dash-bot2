@@ -116,8 +116,8 @@ This layout is a proposal and may change as the design settles.
 
 ## Roadmap
 
-- [ ] Collect and label frames for each game state
-- [ ] Train and evaluate the state CNN
+- [x] Collect and label frames for each game state
+- [x] Train and evaluate the state CNN
 - [ ] Decide the observation variables for the RL agent
 - [ ] Define the reward function
 - [ ] Pick an RL algorithm and build a training environment
