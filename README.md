@@ -38,7 +38,6 @@ The main change is that the bot no longer assumes it is always "playing". A smal
 | **Dead** | State CNN | Compute rewards and gains for the finished attempt, store them, then launch a new experiment if any remain. |
 | **Paused** | State CNN | Do nothing. A pause is assumed to come from the admin. |
 | **Finished level** | State CNN | Update the weights, keep iterating if steps remain (possibly with more exploration), and **send a notification to the admin** so they can review the run. |
-| **Other** | State CNN | To be defined (menus, loading screens, popups). Default: do nothing. |
 
 ### Main loop (training and test)
 
@@ -107,6 +106,8 @@ To be defined. Starting ideas:
 ├── models/
 │   ├── state_cnn.pt
 │   └── policy.pt
+├── training/
+│   ├── CNN.ipynb           # AI model training notebooks
 └── README.md
 ```
 
